@@ -1,0 +1,26 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:background="@drawable/bg_home">
+    <!--  Header  -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="16dp" android:orientation="horizontal">
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="App name title" android:textColor="@android:color/white" android:textSize="18sp"/>
+        <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/crown"/>
+    </LinearLayout>
+
+    <androidx.viewpager2.widget.ViewPager2 android:id="@+id/viewPager" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"/>
+
+    <com.google.android.material.tabs.TabLayout android:id="@+id/tabLayout" android:layout_width="103dp" android:layout_height="7dp" android:layout_gravity="center" android:background="@android:color/transparent" app:tabBackground="@drawable/tab_selector" app:tabGravity="center" app:tabIndicatorHeight="0dp" app:tabPaddingEnd="8dp" app:tabPaddingStart="8dp" app:tabRippleColor="@null"/>
+    <!--  Bottom Controls  -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="80dp" android:layout_marginHorizontal="16dp" android:layout_marginVertical="8dp" android:weightSum="3" android:orientation="horizontal">
+        <!--  Block 1  -->
+        <FrameLayout android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_marginEnd="8dp">
+            <ImageView android:id="@+id/timerButton" android:layout_width="80dp" android:layout_height="80dp" android:layout_gravity="center" android:scaleType="fitCenter" android:src="@drawable/ic_timer"/>
+        </FrameLayout>
+        <!--  Block 2  -->
+        <FrameLayout android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_marginHorizontal="8dp">
+            <ImageView android:id="@+id/playButton" android:layout_width="80dp" android:layout_height="80dp" android:layout_gravity="center" android:scaleType="fitCenter" android:src="@drawable/ic_play"/>
+        </FrameLayout>
+
+        <FrameLayout android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_marginStart="8dp">
+            <ImageView android:id="@+id/selectedButton" android:layout_width="80dp" android:layout_height="80dp" android:layout_gravity="center" android:scaleType="fitCenter" android:src="@drawable/ic_select"/>
+        </FrameLayout>
+    </LinearLayout>
+</LinearLayout>
